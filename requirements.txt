@@ -1,0 +1,10 @@
+python-dotenv
+ipykernel
+markdown
+python-docx
+beautifulsoup4
+wkhtmltopdf
+google-genai
+google-adk
+requests
+Pillow
